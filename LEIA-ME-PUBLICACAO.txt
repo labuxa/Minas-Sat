@@ -1,0 +1,66 @@
+MINAS SAT — SITE REVISADO EM 07/12/2026
+
+COMO SUBIR NO GITHUB
+
+1. Extraia este ZIP e abra a pasta Site_Minas_Sat_2026-12-07_Revisado.
+2. No repositório que já publica www.minassat.com.br, escolha Add file > Upload files.
+3. Arraste os ARQUIVOS E AS PASTAS que estão dentro dessa pasta para a raiz do repositório. O index.html deve ficar na raiz, junto de CNAME e assets. Não envie o ZIP nem crie uma pasta adicional envolvendo o site.
+4. Confirme a substituição dos arquivos e faça o commit na mesma branch usada pelo GitHub Pages. Não é necessário instalar dependências nem executar compilação.
+5. Aguarde a publicação do GitHub Pages e atualize a página. CSS e JavaScript receberam uma nova versão para evitar o uso de cópias antigas em cache.
+
+O pacote contém os arquivos necessários ao site atualizado. Você pode manter os outros arquivos já existentes no repositório, inclusive as imagens PNG antigas. Não é necessário apagar o repositório ou mudar as configurações do domínio.
+
+O QUE FOI MELHORADO
+
+- Imagens da página inicial: 19.890.084 bytes antes e 1.014.274 bytes depois, redução de 94,9% no conjunto das imagens principais. Foram criadas versões WebP e variantes menores para telas menores. O conteúdo das imagens foi preservado; a logo oficial permanece no arquivo original, sem alteração.
+- Carregamento adiado das imagens abaixo da primeira tela; imagens principais das páginas de serviço continuam com prioridade de carregamento.
+- Títulos mais compactos e botão principal de orçamento com maior destaque.
+- Menu acessível em telas menores, com abertura, fechamento e suporte a teclado.
+- Campos do orçamento com rótulos visíveis, exemplos e indicação do que é opcional.
+- Links de WhatsApp com destino real, inclusive quando o JavaScript estiver desativado ou indisponível.
+- Atalhos de consulta nas famílias de produtos.
+- Confirmação mais precisa: o formulário prepara a mensagem no WhatsApp. O visitante precisa enviá-la na conversa para que a Minas Sat a receba. A página de confirmação agora explica essa etapa.
+- Se o navegador bloquear a nova janela, o formulário abre o WhatsApp na aba atual.
+- Preferências de cookies podem ser revistas pelo rodapé. A escolha por cookies essenciais continua permitindo todos os contatos, sem carregar a tag de medição.
+- Metadados de compartilhamento e identificação da logo nos dados estruturados.
+
+MEDIÇÃO DA CAMPANHA
+
+Foram preservados o identificador AW-18248540961 e o rótulo zyFWCO_MlMYcEKHGyv1D que constavam no site publicado.
+
+A conversão existente é acionada nos cliques comerciais no WhatsApp e no início da conversa pelo formulário. Telefone e e-mail ficam como eventos separados, sem disparar esse mesmo rótulo de conversão. Acesso à plataforma, suporte de clientes, Instagram, visualização da página de confirmação e reabertura da conversa nessa página não acionam essa conversão.
+
+Essa medição representa a intenção de contato/clique. Ela não comprova o envio da mensagem, uma venda ou um contrato fechado.
+
+O carregamento da tag depende da autorização para os cookies opcionais. Não foram feitas mudanças no orçamento, segmentação, anúncios ou metas configuradas dentro da conta Google Ads. O recebimento dos eventos pelo Google Ads deve ser conferido após a publicação, com o Tag Assistant/diagnóstico da conta.
+
+PRESERVAÇÃO DA INDEXAÇÃO
+
+As 9 URLs do sitemap foram mantidas. A atualização não cria outros endereços para as páginas comerciais. O arquivo robots.txt e as exclusões intencionais da área do cliente, da confirmação e dos endereços antigos foram preservados. A data de atualização das páginas do sitemap passou para 07/12/2026.
+
+Na exportação do Search Console analisada em 07/12/2026, as 9 páginas do sitemap estavam indexadas. As outras 2 páginas indexadas eram Política de Privacidade e Termos de Uso. Estar indexado não garante posição ou quantidade de visitas.
+
+O acesso HTTP sem www à página de produtos foi confirmado com redirecionamento 301 para a versão oficial. As consultas HTTPS sem www ficaram inconclusivas por falha de conexão. Essa verificação de domínio/certificado depende da hospedagem e não pode ser resolvida apenas substituindo arquivos HTML.
+
+VERIFICAÇÕES REALIZADAS
+
+- A base usada foi o arquivo Site_Minas_Sat_2026-07-19_SEO_Atualizado.zip. Index, CSS e JavaScript dessa base coincidiam byte a byte com a versão publicada antes desta revisão.
+- 29 arquivos HTML verificados, sem destinos internos ausentes.
+- 9 URLs do sitemap preservadas, com canonical e indexação permitida.
+- Logo, CNAME e configuração do GitHub Pages preservados.
+- JavaScript validado sem erro de sintaxe.
+- 17 testes de comportamento: consentimento, cliques comerciais, telefone/e-mail, formulário, validação, bloqueio de nova janela, retorno pelo botão Voltar, confirmação, suporte e menu.
+- Os testes de eventos foram simulados localmente. Não foram enviadas mensagens nem conversões reais para executar os testes.
+- A versão publicada foi inspecionada visualmente. A prévia local do pacote revisado não abriu no navegador de revisão; confira a apresentação final em computador e celular após publicar.
+
+APÓS PUBLICAR
+
+Abra a página inicial, um serviço e a página de produtos. Confira o menu no celular e abra o formulário. A mensagem preparada no WhatsApp deve conter os campos preenchidos; envie somente quando quiser efetivamente falar com a empresa.
+
+Se o site abrir corretamente, mantenha o sitemap que já está enviado no Search Console. Acompanhe o rastreamento e o desempenho das páginas nos dias seguintes.
+
+REFERÊNCIAS TÉCNICAS
+
+Tag do Google: https://developers.google.com/tag-platform/gtagjs/reference?hl=pt-br
+Carregamento de imagens: https://web.dev/articles/browser-level-image-lazy-loading?hl=pt-br
+Indexação: https://support.google.com/webmasters/answer/7440203?hl=pt-BR
