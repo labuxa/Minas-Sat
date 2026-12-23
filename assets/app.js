@@ -26,13 +26,15 @@
     return { ad_storage: value, analytics_storage: value, ad_user_data: value, ad_personalization: value };
   }
   function loadGoogleTag() {
-    if (currentChoice() !== 'all' || window.minasSatGoogleTagLoaded) return;
+    if (window.minasSatGoogleTagLoaded) return;
     var id = String(window.MINAS_SAT.googleAdsId || '').trim();
     if (!/^AW-[0-9]+$/.test(id)) return;
     window.minasSatGoogleTagLoaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
-    window.gtag('consent', 'default', consentValues(true));
+    // Sem o aceite, a tag mede sem gravar nem ler cookies de publicidade.
+    window.gtag('consent', 'default', consentValues(currentChoice() === 'all'));
+    window.gtag('set', 'ads_data_redaction', true);
     window.gtag('js', new Date());
     window.gtag('config', id);
     var tag = document.createElement('script');
@@ -47,7 +49,7 @@
       completed = true;
       if (callback) callback();
     }
-    if (currentChoice() !== 'all' || typeof window.gtag !== 'function') {
+    if (typeof window.gtag !== 'function') {
       finish();
       return;
     }
@@ -228,7 +230,6 @@
     storageSet('minasSatCookieChoice', choice);
     storageSet('minasSatCookiesOk', choice === 'all' ? '1' : '');
     if (typeof window.gtag === 'function') window.gtag('consent', 'update', consentValues(choice === 'all'));
-    if (choice === 'all') loadGoogleTag();
     if (cookies) cookies.classList.remove('show');
     if (settingsTrigger) { settingsTrigger.focus(); settingsTrigger = null; }
   }
@@ -249,5 +250,5 @@
       window.gtag('consent', 'update', consentValues(currentChoice() === 'all'));
     }
   });
-  if (currentChoice() === 'all') loadGoogleTag();
+  loadGoogleTag();
 })();
